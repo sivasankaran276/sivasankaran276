@@ -4,14 +4,14 @@
 
 **Electronics & Instrumentation Engineer · Embedded Systems & Robotics Builder | ESP32 · STM32 · ROS 2 · Digital Twins · FastAPI · Next.js**
 
-<a href="https://sivasankaranportfolio-chi.vercel.app/">
+<a href="https://sivasankaranportfolio-chi.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=0F766E&center=true&vCenter=true&width=680&lines=Building+Embedded+Systems+%26+Industrial+Digital+Twins;Autonomous+Robotics+with+ROS+2%2C+EKF+%26+STM32;Bridging+Real+Hardware+%26+Edge-to-Cloud+Software;B.Tech+EIE+%40+Puducherry+Technological+University" alt="Typing SVG" />
 </a>
 
 <p>
-  <a href="https://sivasankaranportfolio-chi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:Sivasankaran.eie1@gmail.com"><img src="https://img.shields.io/badge/Gmail-B45A27?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/sivasankaran-g-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://sivasankaranportfolio-chi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:sivasankaran.eie1@gmail.com"><img src="https://img.shields.io/badge/Gmail-B45A27?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/sivasankaran-g-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/sivasankaran276"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
@@ -134,12 +134,12 @@ const siva: Engineer = {
 
 | Project | Description | Tech | Source |
 | :--- | :--- | :--- | :---: |
-| **⚙️ IntelliPump Twin** | AI-enabled digital twin for a 230 V AC, 0.5 HP centrifugal pump — streams real-time vibration, temperature, voltage, and current via ESP32 & MQTT to a FastAPI/XGBoost fault-prediction backend with active-LOW relay protection and a live Three.js twin. | `ESP32` `MQTT` `FastAPI` `XGBoost` `Three.js` | [Portfolio](https://sivasankaranportfolio-chi.vercel.app/) |
-| **🤖 OpenFetch-HIL** | Sim-to-hardware mobile robotics architecture combining a 5-state DiffDrive Extended Kalman Filter, Cartographer 2D SLAM, and hardware-in-the-loop control bridging ROS 2 Jazzy & Gazebo Harmonic with STM32 Nucleo-F446RE and Arduino Uno R3. | `ROS 2 Jazzy` `Gazebo` `STM32` `Arduino` `Python` | [GitHub](https://github.com/sivasankaran276) |
+| **⚙️ IntelliPump Twin** | AI-enabled digital twin for a 230 V AC, 0.5 HP centrifugal pump — streams real-time vibration, temperature, voltage, and current via ESP32 & MQTT to a FastAPI/XGBoost fault-prediction backend with active-LOW relay protection and a live Three.js twin. | `ESP32` `MQTT` `FastAPI` `XGBoost` `Three.js` | [Portfolio](https://sivasankaranportfolio-chi.vercel.app) |
+| **🤖 OpenFetch-HIL** | Sim-to-hardware mobile robotics architecture combining a 5-state DiffDrive Extended Kalman Filter, Cartographer 2D SLAM, and hardware-in-the-loop control bridging ROS 2 Jazzy & Gazebo Harmonic with STM32 Nucleo-F446RE and Arduino Uno R3. | `ROS 2 Jazzy` `Gazebo` `STM32` `Arduino` `Python` | [Profile](https://github.com/sivasankaran276) |
 | **⚡ VoltBench** | Browser-based electronics workbench (`v1.3.0`) featuring automated circuit diagnostics, a 4-mode digital multimeter with continuity audio, power budgeting, guided lab campaigns, and BOM export. | `Next.js` `TypeScript` `Tailwind CSS` | [Repo](https://github.com/sivasankaran276/voltbench) |
 | **🧭 Frontier Fetch-Bot** | Autonomous frontier-exploration robotics stack built on TurtleBot3 Waffle Pi using SLAM Toolbox, Nav2 path planning, and `py_trees_ros` behavior-tree orchestration. | `ROS 2 Humble` `SLAM Toolbox` `Nav2` `py_trees` | [Repo](https://github.com/sivasankaran276/fetchbot_ws) |
 | **🚗 e-Yantra Niti Vahan** | Autonomous driving stack in CoppeliaSim featuring PID lane tracking, vision-based traffic sign and obstacle detection, and ArUco-marker autonomous parking. | `CoppeliaSim` `Python` `OpenCV` `PID` | [Repo](https://github.com/sivasankaran276/eyrc-2026-27-niti-vahan) |
-| **📡 TriSync** | LabVIEW multi-sensor data acquisition and condition-monitoring system delivering live waveform visualization, signal conditioning, and automated threshold alerts. | `LabVIEW` `DAQ` `Signal Processing` | [Portfolio](https://sivasankaranportfolio-chi.vercel.app/) |
+| **📡 TriSync** | LabVIEW multi-sensor data acquisition and condition-monitoring system delivering live waveform visualization, signal conditioning, and automated threshold alerts. | `LabVIEW` `DAQ` `Signal Processing` | [Portfolio](https://sivasankaranportfolio-chi.vercel.app) |
 
 ---
 
@@ -237,9 +237,9 @@ current_focus:
 ## 🤝 Let's Build Something Together
 
 <p>
-  <a href="https://sivasankaranportfolio-chi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:Sivasankaran.eie1@gmail.com"><img src="https://img.shields.io/badge/Gmail-B45A27?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/sivasankaran-g-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://sivasankaranportfolio-chi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:sivasankaran.eie1@gmail.com"><img src="https://img.shields.io/badge/Gmail-B45A27?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/sivasankaran-g-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/sivasankaran276"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
