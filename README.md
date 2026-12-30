@@ -2,7 +2,7 @@
 
 # ⚡ Sivasankaran G
 
-**Electronics & Instrumentation Engineer · Embedded Systems & Robotics Builder | ESP32 · STM32 · ROS 2 · Digital Twins · FastAPI · Next.js**
+**Electronics & Instrumentation Engineer · Embedded Systems & Robotics Builder | ESP32 · STM32 · ROS 2 · Digital Twins · Next.js**
 
 <a href="https://sivasankaranportfolio-chi.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=0F766E&center=true&vCenter=true&width=680&lines=Building+Embedded+Systems+%26+Industrial+Digital+Twins;Autonomous+Robotics+with+ROS+2%2C+EKF+%26+STM32;Bridging+Real+Hardware+%26+Edge-to-Cloud+Software;B.Tech+EIE+%40+Puducherry+Technological+University" alt="Typing SVG" />
