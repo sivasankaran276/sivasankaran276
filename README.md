@@ -1,7 +1,5 @@
 <div align="center">
 
-<sub>ELECTRONICS &amp; INSTRUMENTATION · PUDUCHERRY, INDIA</sub>
-
 <h1>Sivasankaran G</h1>
 
 <p>
