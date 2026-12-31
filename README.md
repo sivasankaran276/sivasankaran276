@@ -1,18 +1,19 @@
 <div align="center">
 
-<!-- Sleek Architectural Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0F172A,65:115E59,100:0F766E&height=155&section=header&text=Sivasankaran%20G&fontSize=38&fontColor=F8FAFC&fontAlignY=43&desc=Electronics%20%26%20Instrumentation%20%E2%80%A2%20Embedded%20Systems%20%E2%80%A2%20ROS%202%20Robotics&descSize=14&descAlignY=67&animation=fadeIn" alt="Sivasankaran G" />
+<h1>Sivasankaran G</h1>
 
-<!-- Dual-Theme Typing Subtitle (Widened to Prevent Clipping) -->
-<a href="https://sivasankaranportfolio-chi.vercel.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=2DD4BF&center=true&vCenter=true&width=720&lines=Industrial+Digital+Twins+%26+Edge-to-Cloud+Telemetry;Autonomous+Robotics+with+ROS+2%2C+EKF+%26+STM32+HIL;Embedded+Hardware%2C+RF+Antennas+%26+Lab+Tooling;B.Tech+EIE+%40+Puducherry+Technological+University" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=0F766E&center=true&vCenter=true&width=720&lines=Industrial+Digital+Twins+%26+Edge-to-Cloud+Telemetry;Autonomous+Robotics+with+ROS+2%2C+EKF+%26+STM32+HIL;Embedded+Hardware%2C+RF+Antennas+%26+Lab+Tooling;B.Tech+EIE+%40+Puducherry+Technological+University" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=0F766E&center=true&vCenter=true&width=720&lines=Industrial+Digital+Twins+%26+Edge-to-Cloud+Telemetry;Autonomous+Robotics+with+ROS+2%2C+EKF+%26+STM32+HIL;Embedded+Hardware%2C+RF+Antennas+%26+Lab+Tooling;B.Tech+EIE+%40+Puducherry+Technological+University" alt="Typing Subtitle" />
-  </picture>
-</a>
+<p><strong>Electronics &amp; Instrumentation · Embedded Systems · ROS 2 Robotics · Digital Twins</strong></p>
 
-<br/>
+<!-- Dual-Theme Typing Subtitle -->
+<p>
+  <a href="https://sivasankaranportfolio-chi.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=2DD4BF&center=true&vCenter=true&width=760&lines=Industrial+Digital+Twins+%26+Edge-to-Cloud+Telemetry;Autonomous+Robotics+with+ROS+2%2C+EKF+%26+STM32+HIL;Embedded+Hardware%2C+RF+Antennas+%26+Lab+Tooling;B.Tech+EIE+%40+Puducherry+Technological+University" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=0F766E&center=true&vCenter=true&width=760&lines=Industrial+Digital+Twins+%26+Edge-to-Cloud+Telemetry;Autonomous+Robotics+with+ROS+2%2C+EKF+%26+STM32+HIL;Embedded+Hardware%2C+RF+Antennas+%26+Lab+Tooling;B.Tech+EIE+%40+Puducherry+Technological+University" />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=0F766E&center=true&vCenter=true&width=760&lines=Industrial+Digital+Twins+%26+Edge-to-Cloud+Telemetry;Autonomous+Robotics+with+ROS+2%2C+EKF+%26+STM32+HIL;Embedded+Hardware%2C+RF+Antennas+%26+Lab+Tooling;B.Tech+EIE+%40+Puducherry+Technological+University" alt="Typing Subtitle" />
+    </picture>
+  </a>
+</p>
 
 <!-- Single-Row Action Links -->
 <p>
@@ -64,7 +65,6 @@ const siva: Engineer = {
 
 ### `02` — Selected Work
 
-<!-- Single-row 2-column table avoids GitHub's gray zebra-striping -->
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -109,8 +109,8 @@ const siva: Engineer = {
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,arduino,ros,opencv,matlab,py,fastapi,sklearn,ts,nextjs,threejs,postgres,ubuntu,blender,git&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,arduino,ros,opencv,matlab,py,fastapi,sklearn,ts,nextjs,threejs,postgres,ubuntu,blender,git&perline=8&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Carduino%2Cros%2Copencv%2Cmatlab%2Cpy%2Cfastapi%2Csklearn%2Cts%2Cnextjs%2Cthreejs%2Cpostgres%2Cubuntu%2Cblender%2Cgit&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Carduino%2Cros%2Copencv%2Cmatlab%2Cpy%2Cfastapi%2Csklearn%2Cts%2Cnextjs%2Cthreejs%2Cpostgres%2Cubuntu%2Cblender%2Cgit&perline=8&theme=light" />
   <img alt="Engineering Stack" src="https://skillicons.dev/icons?i=c,cpp,arduino,ros,opencv,matlab,py,fastapi,sklearn,ts,nextjs,threejs,postgres,ubuntu,blender,git&perline=8&theme=light" />
 </picture>
 
@@ -121,8 +121,8 @@ const siva: Engineer = {
   <img src="https://img.shields.io/badge/STM32-1E293B?style=flat-square&logo=stmicroelectronics&logoColor=38BDF8" alt="STM32" />
   <img src="https://img.shields.io/badge/KiCad-1E293B?style=flat-square&logo=kicad&logoColor=60A5FA" alt="KiCad" />
   <img src="https://img.shields.io/badge/LabVIEW-1E293B?style=flat-square&logo=labview&logoColor=FACC15" alt="LabVIEW" />
-  <img src="https://img.shields.io/badge/Gazebo-1E293B?style=flat-square&logo=gazebo&logoColor=FB923C" alt="Gazebo" />
   <img src="https://img.shields.io/badge/MQTT-1E293B?style=flat-square&logo=eclipsemosquitto&logoColor=C084FC" alt="MQTT" />
+  <img src="https://img.shields.io/badge/Gazebo-1E293B?style=flat-square" alt="Gazebo" />
   <img src="https://img.shields.io/badge/CST_Studio-1E293B?style=flat-square" alt="CST Studio" />
   <img src="https://img.shields.io/badge/CoppeliaSim-1E293B?style=flat-square" alt="CoppeliaSim" />
 </p>
@@ -155,7 +155,6 @@ graph LR
 
 <div align="center">
 
-<!-- Dual-Theme Activity Graph (Matches Both Light & Dark Mode) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sivasankaran276&bg_color=0D1117&color=CBD5E1&line=14B8A6&point=FB923C&area=true&area_color=134E4A&hide_border=true&custom_title=Contribution%20Trace" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sivasankaran276&bg_color=FAFAF8&color=334155&line=0F766E&point=B45A27&area=true&area_color=CCFBF1&hide_border=true&custom_title=Contribution%20Trace" />
@@ -164,7 +163,6 @@ graph LR
 
 <br/>
 
-<!-- Dual-Theme Streak Card (No Broken Stats or Grade C) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sivasankaran276&hide_border=true&background=0D1117&ring=14B8A6&fire=FB923C&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&stroke=21262D" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sivasankaran276&hide_border=true&background=FAFAF8&ring=0F766E&fire=B45A27&currStreakLabel=0F766E&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&stroke=E2E8F0" />
