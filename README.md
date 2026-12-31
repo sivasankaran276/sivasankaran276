@@ -1,10 +1,9 @@
 <div align="center">
 
+<sub>ELECTRONICS &amp; INSTRUMENTATION · PUDUCHERRY, INDIA</sub>
+
 <h1>Sivasankaran G</h1>
 
-<p><strong>Electronics &amp; Instrumentation · Embedded Systems · ROS 2 Robotics · Digital Twins</strong></p>
-
-<!-- Dual-Theme Typing Subtitle -->
 <p>
   <a href="https://sivasankaranportfolio-chi.vercel.app/">
     <picture>
@@ -15,7 +14,6 @@
   </a>
 </p>
 
-<!-- Single-Row Action Links -->
 <p>
   <a href="https://sivasankaranportfolio-chi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="Portfolio" /></a>
   &nbsp;
@@ -24,10 +22,11 @@
   <a href="mailto:Sivasankaran.eie1@gmail.com"><img src="https://img.shields.io/badge/Email-B45A27?style=for-the-badge&logo=gmail&logoColor=F8FAFC" alt="Email" /></a>
 </p>
 
-<!-- Quiet Status Strip -->
 <p>
   <img src="https://img.shields.io/badge/Open_To-Embedded_%26_Robotics-1E293B?style=flat-square&labelColor=0F766E" alt="Open To Roles" />
+  &nbsp;
   <img src="https://img.shields.io/badge/Focus-HIL_%26_Digital_Twins-1E293B?style=flat-square&labelColor=B45A27" alt="Focus" />
+  &nbsp;
   <img src="https://komarev.com/ghpvc/?username=sivasankaran276&label=Views&color=0F766E&style=flat-square" alt="Profile Views" />
 </p>
 
@@ -68,33 +67,37 @@ const siva: Engineer = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://sivasankaranportfolio-chi.vercel.app/"><strong>IntelliPump Twin</strong></a> <sup><code>Digital Twin</code></sup><br/>
-      AI-enabled digital twin for a 230 V AC, 0.5 HP centrifugal pump. Streams ESP32 vibration, temperature, voltage &amp; current via MQTT to FastAPI/XGBoost with active-LOW relay protection and a live Three.js twin.<br/>
+      <a href="https://sivasankaranportfolio-chi.vercel.app/"><strong>IntelliPump Twin</strong></a> &nbsp;<sup><code>Digital Twin</code></sup><br/><br/>
+      AI-enabled digital twin for a 230 V AC, 0.5 HP centrifugal pump. Streams ESP32 vibration, temperature, voltage &amp; current via MQTT to FastAPI/XGBoost with active-LOW relay protection and a live Three.js twin.<br/><br/>
       <code>ESP32</code> <code>MQTT</code> <code>FastAPI</code> <code>XGBoost</code> <code>Three.js</code>
       <br/><br/>
       <hr/>
-      <a href="https://github.com/sivasankaran276/voltbench"><strong>VoltBench</strong></a> <sup><code>v1.3.0</code></sup><br/>
-      Browser-based electronics workbench with automated circuit diagnostics, a 4-mode digital multimeter with continuity audio, power budgeting, guided lab campaigns, and clean BOM export.<br/>
+      <br/>
+      <a href="https://github.com/sivasankaran276/voltbench"><strong>VoltBench</strong></a> &nbsp;<sup><code>v1.3.0</code></sup><br/><br/>
+      Browser-based electronics workbench with automated circuit diagnostics, a 4-mode digital multimeter with continuity audio, power budgeting, guided lab campaigns, and clean BOM export.<br/><br/>
       <code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code>
       <br/><br/>
       <hr/>
-      <a href="https://github.com/sivasankaran276/eyrc-2026-27-niti-vahan"><strong>e-Yantra Niti Vahan</strong></a> <sup><code>Perception</code></sup><br/>
-      Autonomous driving stack in CoppeliaSim featuring PID lane tracking, vision-based traffic sign and obstacle detection, and ArUco-marker autonomous parking.<br/>
+      <br/>
+      <a href="https://github.com/sivasankaran276/eyrc-2026-27-niti-vahan"><strong>e-Yantra Niti Vahan</strong></a> &nbsp;<sup><code>Perception</code></sup><br/><br/>
+      Autonomous driving stack in CoppeliaSim featuring PID lane tracking, vision-based traffic sign and obstacle detection, and ArUco-marker autonomous parking.<br/><br/>
       <code>CoppeliaSim</code> <code>Python</code> <code>OpenCV</code> <code>PID</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sivasankaran276"><strong>OpenFetch-HIL</strong></a> <sup><code>Robotics HIL</code></sup><br/>
-      Sim-to-hardware mobile robotics stack combining a 5-state DiffDrive Extended Kalman Filter, Cartographer 2D SLAM, and ROS 2 Jazzy + Gazebo Harmonic bridged to STM32 Nucleo-F446RE and Arduino Uno R3.<br/>
+      <a href="https://github.com/sivasankaran276"><strong>OpenFetch-HIL</strong></a> &nbsp;<sup><code>Robotics HIL</code></sup><br/><br/>
+      Sim-to-hardware mobile robotics stack combining a 5-state DiffDrive Extended Kalman Filter, Cartographer 2D SLAM, and ROS 2 Jazzy + Gazebo Harmonic bridged to STM32 Nucleo-F446RE and Arduino Uno R3.<br/><br/>
       <code>ROS 2 Jazzy</code> <code>Gazebo</code> <code>STM32</code> <code>Arduino</code> <code>Python</code>
       <br/><br/>
       <hr/>
-      <a href="https://github.com/sivasankaran276/fetchbot_ws"><strong>Frontier Fetch-Bot</strong></a> <sup><code>Autonomy</code></sup><br/>
-      Autonomous frontier-exploration robotics stack built on TurtleBot3 Waffle Pi using SLAM Toolbox, Nav2 path planning, and <code>py_trees_ros</code> behavior-tree orchestration.<br/>
+      <br/>
+      <a href="https://github.com/sivasankaran276/fetchbot_ws"><strong>Frontier Fetch-Bot</strong></a> &nbsp;<sup><code>Autonomy</code></sup><br/><br/>
+      Autonomous frontier-exploration robotics stack built on TurtleBot3 Waffle Pi using SLAM Toolbox, Nav2 path planning, and <em>py_trees_ros</em> behavior-tree orchestration.<br/><br/>
       <code>ROS 2 Humble</code> <code>SLAM Toolbox</code> <code>Nav2</code> <code>py_trees</code>
       <br/><br/>
       <hr/>
-      <a href="https://github.com/sivasankaran276/TriSync_intelligent_load_monitoring_system"><strong>TriSync</strong></a> <sup><code>Instrumentation</code></sup><br/>
-      Intelligent multi-sensor load and condition-monitoring system combining LabVIEW DAQ, live waveform visualization, signal conditioning, and ML-assisted fault alerts.<br/>
+      <br/>
+      <a href="https://github.com/sivasankaran276/TriSync_intelligent_load_monitoring_system"><strong>TriSync</strong></a> &nbsp;<sup><code>Instrumentation</code></sup><br/><br/>
+      Intelligent multi-sensor load and condition-monitoring system combining LabVIEW DAQ, live waveform visualization, signal conditioning, and ML-assisted fault alerts.<br/><br/>
       <code>LabVIEW</code> <code>DAQ</code> <code>Python</code> <code>Signal Processing</code>
     </td>
   </tr>
@@ -115,6 +118,8 @@ const siva: Engineer = {
 </picture>
 
 <br/><br/>
+
+<sub><strong>HARDWARE · RF · SIMULATION</strong></sub>
 
 <p>
   <img src="https://img.shields.io/badge/ESP32-1E293B?style=flat-square&logo=espressif&logoColor=F87171" alt="ESP32" />
@@ -147,7 +152,9 @@ graph LR
     style E fill:#B45A27,stroke:#FDBA74,stroke-width:2px,color:#F8FAFC
 ```
 
-<sub><strong>Simulate</strong> dynamics &amp; noise margins before touching copper · <strong>HIL Test</strong> firmware under real sensor drift · <strong>Digital Twin</strong> closes the loop with live diagnostics.</sub>
+<p align="center">
+  <sub><strong>Simulate</strong> dynamics &amp; noise margins before touching copper · <strong>HIL Test</strong> firmware under real sensor drift · <strong>Digital Twin</strong> closes the loop with live diagnostics.</sub>
+</p>
 
 ---
 
@@ -155,54 +162,23 @@ graph LR
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sivasankaran276&bg_color=0D1117&color=CBD5E1&line=14B8A6&point=FB923C&area=true&area_color=134E4A&hide_border=true&custom_title=Contribution%20Trace" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sivasankaran276&bg_color=FAFAF8&color=334155&line=0F766E&point=B45A27&area=true&area_color=CCFBF1&hide_border=true&custom_title=Contribution%20Trace" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sivasankaran276&bg_color=FAFAF8&color=334155&line=0F766E&point=B45A27&area=true&area_color=CCFBF1&hide_border=true&custom_title=Contribution%20Trace" alt="Contribution Trace" />
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sivasankaran276&bg_color=0D1117&color=CBD5E1&line=14B8A6&point=FB923C&area=true&area_color=134E4A&hide_border=true&custom_title=Contribution%20Trace" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sivasankaran276&bg_color=FAFAF8&color=334155&line=0F766E&point=B45A27&area=true&area_color=CCFBF1&hide_border=true&custom_title=Contribution%20Trace" />
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sivasankaran276&bg_color=FAFAF8&color=334155&line=0F766E&point=B45A27&area=true&area_color=CCFBF1&hide_border=true&custom_title=Contribution%20Trace" alt="Contribution Trace" />
+  </picture>
+</p>
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sivasankaran276&hide_border=true&background=0D1117&ring=14B8A6&fire=FB923C&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&stroke=21262D" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sivasankaran276&hide_border=true&background=FAFAF8&ring=0F766E&fire=B45A27&currStreakLabel=0F766E&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&stroke=E2E8F0" />
-  <img height="155" src="https://streak-stats.demolab.com?user=sivasankaran276&hide_border=true&background=FAFAF8&ring=0F766E&fire=B45A27&currStreakLabel=0F766E&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&stroke=E2E8F0" alt="GitHub Streak" />
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sivasankaran276&hide_border=true&background=0D1117&ring=14B8A6&fire=FB923C&currStreakLabel=2DD4BF&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8&stroke=21262D" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sivasankaran276&hide_border=true&background=FAFAF8&ring=0F766E&fire=B45A27&currStreakLabel=0F766E&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&stroke=E2E8F0" />
+    <img height="155" src="https://streak-stats.demolab.com?user=sivasankaran276&hide_border=true&background=FAFAF8&ring=0F766E&fire=B45A27&currStreakLabel=0F766E&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B&stroke=E2E8F0" alt="GitHub Streak" />
+  </picture>
+</p>
 
 </div>
-
----
-
-### `06` — Now & Beyond
-
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <sub><strong>CURRENTLY BUILDING</strong></sub>
-      <ul>
-        <li>IEEE CoDIT 2027 paper on pump digital twins</li>
-        <li>OpenFetch-HIL (ROS 2 + STM32/Arduino)</li>
-        <li>VoltBench lab releases &amp; EMG hand twin</li>
-      </ul>
-    </td>
-    <td valign="top" width="33%">
-      <sub><strong>EXPLORING &amp; LEARNING</strong></sub>
-      <ul>
-        <li>GATE 2027 (IN) &amp; BARC OCES prep</li>
-        <li>Linux internals &amp; bare-metal STM32 C++</li>
-        <li>Edge ML, HART/PLC &amp; MCP workflows</li>
-      </ul>
-    </td>
-    <td valign="top" width="33%">
-      <sub><strong>BEYOND CODE</strong></sub>
-      <ul>
-        <li>Design Team — JIGYASA '26 (PTU)</li>
-        <li>Procedural 3D scenes in Blender 5.0</li>
-        <li>Index ETFs, deep work &amp; mental models</li>
-      </ul>
-    </td>
-  </tr>
-</table>
 
 ---
 
